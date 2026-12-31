@@ -1,0 +1,27 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1200 400" preserveAspectRatio="none">
+<g opacity=".85"><use href="#cloud" x="-40" y="132"/><use href="#cloud" transform="translate(970 50) scale(.65)"/><use href="#cloud" transform="translate(1090 280)"/><use href="#cloud" transform="translate(240 32) scale(.44)"/></g>
+<defs>
+<path id="cloud" fill="white" d="M0 60a30 30 0 0 1 30-30A44 44 0 0 1 113 24a35 35 0 0 1 48 23A22 22 0 0 1 165 90H30A30 30 0 0 1 0 60"/>
+  <radialGradient id="sun" cx=".4" cy=".3" r=".7"><stop stop-color="#fff98b"/><stop offset="1" stop-color="#ffb022"/></radialGradient>
+  <g id="eye"><ellipse rx="8" ry="11" fill="#472940"/><circle cx="-2" cy="-4" r="3" fill="white"/></g>
+  <g id="face">
+    <use href="#eye" x="-25"/><use href="#eye" x="25"/>
+    <g fill="#ff8586" opacity=".7"><ellipse cx="-39" cy="12" rx="10" ry="6"/><ellipse cx="39" cy="12" rx="10" ry="6"/></g>
+    <path d="M-10 16Q0 27 10 16" fill="none" stroke="#633543" stroke-width="4" stroke-linecap="round"/>
+  </g>
+</defs>
+<g transform="translate(140 105)">
+  <circle r="81" fill="none" stroke="#ffe25b" stroke-width="22" stroke-dasharray="2 32" stroke-linecap="round"/>
+  <circle r="65" fill="url(#sun)"/>
+  <use href="#face" y="4"/>
+</g>
+<g fill="none" stroke-width="15" opacity=".9">
+  <path d="M825 200a140 140 0 0 1 280 0" stroke="#ff7798"/>
+  <path d="M839 200a126 126 0 0 1 252 0" stroke="#ffad50"/>
+  <path d="M853 200a112 112 0 0 1 224 0" stroke="#ffeb76"/>
+  <path d="M867 200a98 98 0 0 1 196 0" stroke="#60de9b"/>
+  <path d="M881 200a84 84 0 0 1 168 0" stroke="#8c92fc"/>
+</g>
+<use href="#cloud" transform="translate(775 140) scale(.75)"/>
+<use href="#cloud" transform="translate(1010 117) scale(.95)"/>
+</svg>

@@ -1,0 +1,40 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 540 1200 260" preserveAspectRatio="none">
+<defs>
+<path id="cloud" fill="white" d="M0 60a30 30 0 0 1 30-30A44 44 0 0 1 113 24a35 35 0 0 1 48 23A22 22 0 0 1 165 90H30A30 30 0 0 1 0 60"/>
+<g id="flower"><path d="M0 0v50q-25-3-24-22 16 0 24 17 8-22 26-21-3 24-26 26" stroke="#46a651" stroke-width="4" fill="#46a651"/><path fill="currentColor" d="M-7-8a9 9 0 1 1 15 0A9 9 0 1 1 12 7a9 9 0 1 1-12 9A9 9 0 1 1-13 6a9 9 0 1 1 6-14"/><circle r="8" fill="#ffbc27"/></g>
+</defs>
+<defs>
+  <radialGradient id="sun" cx=".4" cy=".3" r=".7"><stop stop-color="#fff98b"/><stop offset="1" stop-color="#ffb022"/></radialGradient>
+  <radialGradient id="fur" cx=".46" cy=".3" r=".72"><stop stop-color="#fff"/><stop offset=".72" stop-color="#fff6ea"/><stop offset="1" stop-color="#edc7ab"/></radialGradient>
+  <radialGradient id="bear" cx=".4" cy=".28" r=".75"><stop stop-color="#ffd18a"/><stop offset="1" stop-color="#c47239"/></radialGradient>
+  <g id="eye"><ellipse rx="8" ry="11" fill="#472940"/><circle cx="-2" cy="-4" r="3" fill="white"/></g>
+  <g id="face">
+    <use href="#eye" x="-25"/><use href="#eye" x="25"/>
+    <g fill="#ff8586" opacity=".7"><ellipse cx="-39" cy="12" rx="10" ry="6"/><ellipse cx="39" cy="12" rx="10" ry="6"/></g>
+    <path d="M-10 16Q0 27 10 16" fill="none" stroke="#633543" stroke-width="4" stroke-linecap="round"/>
+  </g>
+  <g id="ear"><ellipse rx="19" ry="54" fill="url(#fur)"/><ellipse rx="10" ry="41" fill="#ffa6ae"/></g>
+  <g id="round"><circle r="26" fill="url(#bear)"/><circle r="16" fill="#984e37"/></g>
+</defs>
+<path fill="#b4e975" d="M0 605Q190 575 560 757Q990 570 1200 610V800H0"/>
+<path fill="#85da70" d="M0 730Q320 596 800 800H0"/>
+<path fill="#66cb76" d="M0 800Q800 642 1200 734V800"/>
+<g transform="translate(123 733) rotate(-8) scale(.86)">
+  <use href="#ear" transform="translate(-28 -61) rotate(-13)"/>
+  <use href="#ear" transform="translate(25 -63) rotate(12)"/>
+  <ellipse cy="75" rx="47" ry="53" fill="url(#fur)"/>
+  <ellipse rx="64" ry="55" fill="url(#fur)"/>
+  <use href="#face"/>
+  <path d="M-7 7Q0 3 7 7Q0 19-7 7" fill="#e77778"/>
+</g>
+<g transform="translate(1062 726) rotate(8)">
+  <use href="#round" x="-49" y="-38"/><use href="#round" x="49" y="-38"/>
+  <ellipse cy="76" rx="52" ry="54" fill="url(#bear)"/>
+  <ellipse rx="66" ry="59" fill="url(#bear)"/>
+  <ellipse cy="20" rx="26" ry="21" fill="#ffe1ac"/>
+  <use href="#face"/>
+  <ellipse cy="9" rx="9" ry="6" fill="#562d26"/>
+</g>
+<path fill="#45b872" d="M0 800v-35q50-25 111 8 47-25 111 27M950 800q60-40 120-22 70-45 130-20v42"/>
+<use href="#flower" color="white" transform="translate(57 716) rotate(-12)"/><use href="#flower" color="#ff89ad" transform="translate(171 773) scale(.72)"/><use href="#flower" color="white" transform="translate(1005 765) scale(.83)"/><use href="#flower" color="#ffe363" transform="translate(1150 696) rotate(12)"/>
+</svg>

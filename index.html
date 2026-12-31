@@ -1,0 +1,74 @@
+<!doctype html>
+<html lang="en">
+  <head>
+    <meta charset="utf-8" />
+    <meta
+      name="viewport"
+      content="width=device-width, initial-scale=1, viewport-fit=cover"
+    />
+    <title>ABC Garden</title>
+    <meta name="author" content="Shwez Studio LLP" />
+    <meta
+      name="description"
+      content="Practice tracing English, Hindi and Gujarati letters with animated demonstrations and audio."
+    />
+    <link rel="stylesheet" href="style.css" />
+    <script defer src="icons.js"></script>
+    <script defer src="letters.js"></script>
+    <script defer src="strokes.js"></script>
+    <script defer src="demo.js"></script>
+    <script defer src="app.js"></script>
+  </head>
+  <body>
+    <header>
+      <button id="back" aria-label="Home, all letters" hidden>
+        <small>Home</small>
+      </button>
+      <h1><span>A</span><span>B</span><span>C</span> Garden</h1>
+      <button id="score" aria-live="polite" aria-haspopup="dialog"></button>
+    </header>
+    <dialog id="progress" aria-labelledby="resetTitle">
+      <h2 id="resetTitle"></h2>
+      <p>Stars for the other alphabets will stay.</p>
+      <form method="dialog">
+        <button value="cancel" autofocus>Cancel</button>
+        <button value="reset" id="reset">Reset stars</button>
+      </form>
+    </dialog>
+    <main id="picker">
+      <nav aria-label="Alphabet">
+        <button data-lang="en">English</button>
+        <button data-lang="hi" lang="hi">हिन्दी</button>
+        <button data-lang="gu" lang="gu">ગુજરાતી</button>
+      </nav>
+      <div id="home"></div>
+    </main>
+    <main id="lesson" hidden>
+      <div id="stage">
+        <canvas id="guide"></canvas>
+        <canvas id="demo" width="720" height="960" aria-hidden="true"></canvas>
+        <canvas id="ink" aria-label="Trace here"></canvas>
+        <output id="reward" hidden> Great job!</output>
+      </div>
+      <div id="status" role="status"></div>
+      <footer>
+        <button id="prev" aria-label="Back to previous letter">
+          <small>Back</small>
+        </button>
+        <button id="case">
+          <span id="caseIcon">abc</span><small id="caseLabel">Small</small>
+        </button>
+        <button id="play" aria-label="Show tracing demo">
+          <small>Demo</small>
+        </button>
+        <button id="sound" aria-label="Listen to letter">
+          <small>Listen</small>
+        </button>
+        <button id="clear" aria-label="Clear drawing">
+          <small>Clear</small>
+        </button>
+        <button id="next" aria-label="Next letter"><small>Next</small></button>
+      </footer>
+    </main>
+  </body>
+</html>
