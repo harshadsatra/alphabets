@@ -1,0 +1,16 @@
+{
+  "name": "ABC Garden – Alphabet Tracing",
+  "short_name": "ABC Garden",
+  "description": "Trace English, Hindi and Gujarati letters with guided strokes.",
+  "lang": "en",
+  "id": "/",
+  "start_url": "/",
+  "scope": "/",
+  "display": "standalone",
+  "background_color": "#dcf9ff",
+  "theme_color": "#7bd6ff",
+  "icons": [
+    { "src": "/icon-192.png", "type": "image/png", "sizes": "192x192" },
+    { "src": "/icon-512.png", "type": "image/png", "sizes": "512x512" }
+  ]
+}

@@ -1,0 +1,8 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 940 940">
+  <title>ABC Garden</title>
+  <defs><path id="letter" d="M690 -118Q705 -88 706 -67Q707 -46 693 -30Q679 -14 648 2Q600 25 574 16Q548 8 525 -41L355 -389L187 -40Q163 7 137 15Q111 24 64 1Q33 -14 18 -30Q4 -46 5 -67Q6 -88 21 -118L272 -638Q284 -662 307 -676Q331 -691 356 -691Q374 -691 389 -684Q405 -678 418 -666Q431 -654 439 -637L690 -118ZM197 -136L273 -292L438 -292L514 -136L197 -136Z"/></defs>
+  <g transform="translate(428 461) rotate(-9) translate(-355 333)">
+    <use href="#letter" fill="white" stroke="white" stroke-linejoin="round" stroke-width="140"/>
+    <use href="#letter" fill="#ff5575"/>
+  </g>
+</svg>

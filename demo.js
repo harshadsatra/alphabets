@@ -18,18 +18,13 @@ function traceGeometry(data, english, lower) {
     xs = flat.map((p) => p.x),
     ys = flat.map((p) => p.y);
   const cx = (Math.min(...xs) + Math.max(...xs)) / 2;
-  const cy = english
-    ? lower
-      ? 79
-      : 70
-    : (Math.min(...ys) + Math.max(...ys)) / 2;
-  const zoom = english
-    ? 5.5
-    : Math.min(
-        7.2,
-        600 / (Math.max(...xs) - Math.min(...xs)),
-        800 / (Math.max(...ys) - Math.min(...ys)),
-      );
+  const cy = (Math.min(...ys) + Math.max(...ys)) / 2;
+  // Fit the actual ink bounds, reserving room for round caps and the pen.
+  const zoom = Math.min(
+    english && lower ? 11 : 10,
+    602 / (Math.max(...xs) - Math.min(...xs)),
+    836 / (Math.max(...ys) - Math.min(...ys)),
+  );
   const matrix = new DOMMatrix()
     .translate(360, 480)
     .scale(zoom)

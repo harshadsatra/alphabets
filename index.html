@@ -6,12 +6,129 @@
       name="viewport"
       content="width=device-width, initial-scale=1, viewport-fit=cover"
     />
-    <title>ABC Garden</title>
-    <meta name="author" content="Shwez Studio LLP" />
+    <title>
+      Alphabet Tracing for Kids in English, Hindi &amp; Gujarati | ABC Garden
+    </title>
     <meta
       name="description"
-      content="Practice tracing English, Hindi and Gujarati letters with animated demonstrations and audio."
+      content="Trace English, Hindi and Gujarati letters for free in ABC Garden. Follow animated strokes, hear letter names and earn stars with a finger, stylus or mouse."
     />
+    <meta name="author" content="Shwez Studio LLP" />
+    <meta name="robots" content="index,follow,max-image-preview:large" />
+    <meta name="theme-color" content="#7bd6ff" />
+    <meta name="application-name" content="ABC Garden" />
+    <meta name="apple-mobile-web-app-title" content="ABC Garden" />
+    <meta name="mobile-web-app-capable" content="yes" />
+    <meta name="referrer" content="strict-origin-when-cross-origin" />
+    <link rel="canonical" href="https://alphabet.shwez.in/" />
+    <link rel="icon" href="/favicon.ico" sizes="16x16 32x32 48x48" />
+    <link rel="icon" href="/favicon.svg" type="image/svg+xml" sizes="any" />
+    <link rel="apple-touch-icon" sizes="180x180" href="/apple-touch-icon.png" />
+    <link rel="manifest" href="/site.webmanifest" />
+    <link
+      rel="preload"
+      href="fredoka.ttf"
+      as="font"
+      type="font/ttf"
+      crossorigin
+    />
+    <meta property="og:type" content="website" />
+    <meta property="og:url" content="https://alphabet.shwez.in/" />
+    <meta property="og:site_name" content="ABC Garden" />
+    <meta property="og:locale" content="en_IN" />
+    <meta
+      property="og:title"
+      content="ABC Garden | Alphabet Tracing for Kids"
+    />
+    <meta
+      property="og:description"
+      content="Pick a letter, follow the dots and earn a star. Free tracing practice in English, Hindi and Gujarati."
+    />
+    <meta property="og:image" content="https://alphabet.shwez.in/share.png" />
+    <meta property="og:image:type" content="image/png" />
+    <meta property="og:image:width" content="1200" />
+    <meta property="og:image:height" content="630" />
+    <meta
+      property="og:image:alt"
+      content="ABC Garden by Shwez Studio with English, Hindi and Gujarati letter cards in a sunny garden."
+    />
+    <meta name="twitter:card" content="summary_large_image" />
+    <meta
+      name="twitter:title"
+      content="ABC Garden | Alphabet Tracing for Kids"
+    />
+    <meta
+      name="twitter:description"
+      content="Free English, Hindi and Gujarati tracing practice. Follow the dots, listen and earn stars."
+    />
+    <meta name="twitter:image" content="https://alphabet.shwez.in/share.png" />
+    <meta
+      name="twitter:image:alt"
+      content="ABC Garden by Shwez Studio with English, Hindi and Gujarati letter cards in a sunny garden."
+    />
+    <script type="application/ld+json">
+      {
+        "@context": "https://schema.org",
+        "@graph": [
+          {
+            "@type": "Organization",
+            "@id": "https://alphabet.shwez.in/#publisher",
+            "name": "Shwez Studio",
+            "legalName": "Shwez Studio LLP",
+            "email": "hello@shwezstudio.in",
+            "url": "https://www.shwezstudio.in/"
+          },
+          {
+            "@type": "WebSite",
+            "@id": "https://alphabet.shwez.in/#site",
+            "url": "https://alphabet.shwez.in/",
+            "name": "ABC Garden",
+            "inLanguage": "en",
+            "publisher": { "@id": "https://alphabet.shwez.in/#publisher" }
+          },
+          {
+            "@type": "WebPage",
+            "@id": "https://alphabet.shwez.in/#page",
+            "url": "https://alphabet.shwez.in/",
+            "name": "Alphabet Tracing for Kids in English, Hindi & Gujarati | ABC Garden",
+            "isPartOf": { "@id": "https://alphabet.shwez.in/#site" },
+            "mainEntity": { "@id": "https://alphabet.shwez.in/#app" },
+            "inLanguage": "en",
+            "primaryImageOfPage": {
+              "@type": "ImageObject",
+              "url": "https://alphabet.shwez.in/share.png",
+              "width": 1200,
+              "height": 630
+            }
+          },
+          {
+            "@type": ["WebApplication", "LearningResource"],
+            "@id": "https://alphabet.shwez.in/#app",
+            "name": "ABC Garden",
+            "url": "https://alphabet.shwez.in/",
+            "description": "Free alphabet tracing practice for children with animated demonstrations, directional arrows and stars.",
+            "applicationCategory": "EducationalApplication",
+            "operatingSystem": "Any",
+            "browserRequirements": "Requires JavaScript and a modern browser with canvas support.",
+            "image": "https://alphabet.shwez.in/share.png",
+            "inLanguage": ["en", "hi", "gu"],
+            "teaches": [
+              "English alphabet tracing",
+              "Hindi letter formation",
+              "Gujarati letter formation"
+            ],
+            "learningResourceType": "Interactive exercise",
+            "isAccessibleForFree": true,
+            "offers": {
+              "@type": "Offer",
+              "price": "0",
+              "priceCurrency": "INR"
+            },
+            "publisher": { "@id": "https://alphabet.shwez.in/#publisher" }
+          }
+        ]
+      }
+    </script>
     <link rel="stylesheet" href="style.css" />
     <script defer src="icons.js"></script>
     <script defer src="letters.js"></script>
@@ -42,6 +159,69 @@
         <button data-lang="gu" lang="gu">ગુજરાતી</button>
       </nav>
       <div id="home"></div>
+      <noscript
+        >ABC Garden needs JavaScript to show letters and play tracing demos.
+        Enable JavaScript and reload this page.</noscript
+      >
+      <footer class="garden-credit">
+        <details>
+          <summary>For parents</summary>
+          <section>
+            <h2>Alphabet tracing for kids</h2>
+            <p>
+              ABC Garden is a free place to practise writing. Pick an English
+              capital or small letter, a Hindi letter such as
+              <span lang="hi">अ</span>, or a Gujarati letter such as
+              <span lang="gu">અ</span>.
+            </p>
+            <p>
+              Tap Demo to watch the strokes. Start at the green dot and follow
+              the arrows with a finger, stylus or mouse. Trace the letter to
+              earn a star. Tap Clear to try again.
+            </p>
+            <h3>Sound and progress</h3>
+            <p>
+              Listen uses supported voices on your device. Gujarati may use a
+              Hindi approximation. Reset clears stars only for the selected
+              alphabet.
+            </p>
+            <h3>Suggest a feature</h3>
+            <p>
+              What would help your child practise? Email
+              <a
+                href="mailto:hello@shwezstudio.in?subject=ABC%20Garden%20feature%20request"
+                >hello@shwezstudio.in</a
+              >. Please leave out children’s personal details.
+            </p>
+            <h3>Privacy</h3>
+            <p>
+              Stars stay in this browser. Drawings are temporary. ABC Garden has
+              no accounts, ads or analytics scripts. Your browser may use an
+              online service to read a letter aloud. The hosting provider may
+              log page requests.
+            </p>
+            <p>
+              The studio link opens another website with campaign tags that
+              identify this footer as the source.
+            </p>
+            <small>© 2027 Shwez Studio LLP. All rights reserved.</small>
+          </section>
+        </details>
+        <a
+          href="https://www.shwezstudio.in/?utm_source=alphabet.shwez.in&amp;utm_medium=referral&amp;utm_campaign=abc_garden&amp;utm_content=footer"
+          target="_blank"
+          rel="noopener"
+          aria-label="Grown with love by Shwez Studio (opens in a new tab)"
+          >Grown with
+          <svg viewBox="0 0 24 24" aria-hidden="true">
+            <path
+              fill="#e94c71"
+              d="M12 22C9 19 1 14 1 8a6 6 0 0 1 11-3 6 6 0 0 1 11 3c0 6-8 11-11 14"
+            />
+          </svg>
+          by <strong>Shwez Studio</strong>
+        </a>
+      </footer>
     </main>
     <main id="lesson" hidden>
       <div id="stage">
@@ -51,7 +231,7 @@
         <output id="reward" hidden> Great job!</output>
       </div>
       <div id="status" role="status"></div>
-      <footer>
+      <div class="controls" role="group" aria-label="Tracing controls">
         <button id="prev" aria-label="Back to previous letter">
           <small>Back</small>
         </button>
@@ -68,7 +248,7 @@
           <small>Clear</small>
         </button>
         <button id="next" aria-label="Next letter"><small>Next</small></button>
-      </footer>
+      </div>
     </main>
   </body>
 </html>

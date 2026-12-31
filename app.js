@@ -104,6 +104,14 @@ function stopAudio() {
   player.pause();
   synth?.cancel();
 }
+let noticeTimer;
+function audioNotice(message) {
+  $("status").textContent = message;
+  clearTimeout(noticeTimer);
+  noticeTimer = setTimeout(() => {
+    $("status").textContent = "";
+  }, 2800);
+}
 function sayLetter() {
   stopAudio();
   const current = request;
@@ -120,11 +128,10 @@ function sayLetter() {
   const voice = femaleVoice("gu");
   function speak(text, locale, selected) {
     const fail = () => {
-      if (current === request)
-        $("status").textContent = "Tap the speaker to try again";
+      if (current === request) audioNotice("Tap Listen to try again");
     };
     if (!synth || !selected) {
-      $("status").textContent = "No supported voice found for this language.";
+      audioNotice("No supported voice found for this language.");
       return;
     }
     const utterance = new SpeechSynthesisUtterance(text);
@@ -198,8 +205,12 @@ function show(i) {
   $("case").hidden = lang !== "en";
   $("caseIcon").textContent = lower ? "ABC" : "abc";
   $("caseLabel").textContent = lower ? "Capital" : "Small";
-  $("status").innerHTML =
-    lang === "en" ? icon(index) + " " + words[index] : letter();
+  $("status").textContent = "";
+  ink.setAttribute(
+    "aria-label",
+    "Trace " + (lower ? letter().toLowerCase() : letter()),
+  );
+  ink.lang = lang;
   clearInk();
   drawGuide();
   sayLetter();

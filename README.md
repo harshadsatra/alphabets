@@ -33,3 +33,17 @@ Copyright (c) 2027 Shwez Studio LLP. All rights reserved.
 No permission is granted to copy, modify or distribute this code without written consent.
 
 See [LICENSE](LICENSE). The bundled Fredoka font is separately licensed under the [SIL Open Font License 1.1](OFL.txt).
+
+## Publish to alphabet.shwez.in
+
+Run `python3 package_site.py` from the project folder. Extract the contents of
+`alphabet.shwez.in.zip` directly into the subdomain's web root. Keep the Git
+directory, local voice clips and development files off the web server.
+
+1. Point the subdomain to the host, enable HTTPS and redirect HTTP to HTTPS.
+2. Serve `index.html` at the root. Configure missing paths to serve `404.html` with HTTP status 404. Disable directory listings.
+3. Check `/robots.txt`, `/sitemap.xml`, `/share.png` and `/site.webmanifest` over HTTPS. Use revalidation for unversioned HTML, CSS and JavaScript.
+4. Check speech on iPad Safari, the feature request email in For parents, and the social preview. Submit the sitemap in the verified Google Search Console property.
+
+The main page is the only indexable URL. Letters are in-page activities. The
+footer, parent notes, studio link and email are hidden while tracing.

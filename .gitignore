@@ -159,3 +159,6 @@ vite.config.ts.timestamp-*
 # Local development and personal voice recordings
 .DS_Store
 /voice/
+
+# Upload package
+/alphabet.shwez.in.zip
