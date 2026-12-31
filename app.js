@@ -28,8 +28,19 @@ function score() {
   $("reset").disabled = count === 0;
 }
 
+$("parentsButton").onclick = () => {
+  const dialog = $("parents");
+  dialog.showModal();
+  dialog.querySelector("section").scrollTop = 0;
+};
+$("parents").onclick = (event) => {
+  if (event.target === event.currentTarget) event.currentTarget.close();
+};
+
 $("score").onclick = () => {
-  const name = { en: "English", hi: "Hindi", gu: "Gujarati" }[lang];
+  const name = { en: "English", hi: "Hindi", gu: "Gujarati", mr: "Marathi" }[
+    lang
+  ];
   $("resetTitle").textContent = "Reset " + name + " stars?";
   $("progress").returnValue = "cancel";
   $("progress").showModal();
@@ -121,11 +132,11 @@ function sayLetter() {
       .find(
         (v) =>
           v.lang.toLowerCase().split(/[-_]/)[0] === code &&
-          /\b(female|samantha|karen|moira|tessa|serena|lekha|swara|kalpana|dhwani|isha|veena|heera|neerja)\b/i.test(
+          /\b(female|samantha|karen|moira|tessa|serena|lekha|swara|kalpana|dhwani|isha|veena|heera|neerja|aarohi)\b/i.test(
             v.name,
           ),
       );
-  const voice = femaleVoice("gu");
+  const voice = femaleVoice(lang);
   function speak(text, locale, selected) {
     const fail = () => {
       if (current === request) audioNotice("Tap Listen to try again");
@@ -142,24 +153,34 @@ function sayLetter() {
     utterance.onerror = fail;
     synth.speak(utterance);
   }
-  if (lang === "gu" && voice) return speak(letter(), voice.lang, voice);
+  if ((lang === "gu" || lang === "mr") && voice)
+    return speak(letter(), voice.lang, voice);
   // Gujarati and Devanagari have corresponding Unicode positions.
-  const hindi =
+  const symbol =
     lang === "gu"
-      ? SETS.hi.indexOf(
-          [...letter()]
-            .map((c) => String.fromCharCode(c.charCodeAt(0) - 384))
-            .join(""),
-        )
-      : index;
-  const clip = lang === "gu" && hindi >= 0 ? "hi" + hindi : key(index);
+      ? [...letter()]
+          .map((c) => String.fromCharCode(c.charCodeAt(0) - 384))
+          .join("")
+      : letter();
+  const hindi = SETS.hi.indexOf(symbol);
+  const clip =
+    lang === "en"
+      ? key(index)
+      : hindi >= 0
+        ? "hi" + hindi
+        : symbol === "ळ"
+          ? "gu46"
+          : null;
   function deviceSpeech() {
     if (current !== request) return;
-    const text = lang === "en" ? names[index] : hindiNames[hindi] || "अळ";
+    const text =
+      lang === "en"
+        ? names[index]
+        : hindiNames[hindi] || (symbol === "ळ" ? "अळ" : symbol);
     const fallback = femaleVoice(lang === "en" ? "en" : "hi");
     speak(text, fallback?.lang, fallback);
   }
-  if (!localClips) return deviceSpeech();
+  if (!localClips || !clip) return deviceSpeech();
   player.src = "voice/" + clip + ".mp3?v=2";
   player.play().catch(deviceSpeech);
 }

@@ -7,11 +7,12 @@
       content="width=device-width, initial-scale=1, viewport-fit=cover"
     />
     <title>
-      Alphabet Tracing for Kids in English, Hindi &amp; Gujarati | ABC Garden
+      Alphabet Tracing for Kids in English, Hindi, Gujarati &amp; Marathi | ABC
+      Garden
     </title>
     <meta
       name="description"
-      content="Trace English, Hindi and Gujarati letters for free in ABC Garden. Follow animated strokes, hear letter names and earn stars with a finger, stylus or mouse."
+      content="Trace English, Hindi, Gujarati and Marathi letters for free in ABC Garden. Follow animated strokes, hear letter names and earn stars with a finger, stylus or mouse."
     />
     <meta name="author" content="Shwez Studio LLP" />
     <meta name="robots" content="index,follow,max-image-preview:large" />
@@ -42,7 +43,7 @@
     />
     <meta
       property="og:description"
-      content="Pick a letter, follow the dots and earn a star. Free tracing practice in English, Hindi and Gujarati."
+      content="Pick a letter, follow the dots and earn a star. Free tracing practice in English, Hindi, Gujarati and Marathi."
     />
     <meta property="og:image" content="https://alphabet.shwez.in/share.png" />
     <meta property="og:image:type" content="image/png" />
@@ -50,7 +51,7 @@
     <meta property="og:image:height" content="630" />
     <meta
       property="og:image:alt"
-      content="ABC Garden by Shwez Studio with English, Hindi and Gujarati letter cards in a sunny garden."
+      content="ABC Garden by Shwez Studio in a sunny garden with English, Hindi, Gujarati and Marathi listed below the cards."
     />
     <meta name="twitter:card" content="summary_large_image" />
     <meta
@@ -59,12 +60,12 @@
     />
     <meta
       name="twitter:description"
-      content="Free English, Hindi and Gujarati tracing practice. Follow the dots, listen and earn stars."
+      content="Free English, Hindi, Gujarati and Marathi tracing practice. Follow the dots, listen and earn stars."
     />
     <meta name="twitter:image" content="https://alphabet.shwez.in/share.png" />
     <meta
       name="twitter:image:alt"
-      content="ABC Garden by Shwez Studio with English, Hindi and Gujarati letter cards in a sunny garden."
+      content="ABC Garden by Shwez Studio in a sunny garden with English, Hindi, Gujarati and Marathi listed below the cards."
     />
     <script type="application/ld+json">
       {
@@ -90,7 +91,7 @@
             "@type": "WebPage",
             "@id": "https://alphabet.shwez.in/#page",
             "url": "https://alphabet.shwez.in/",
-            "name": "Alphabet Tracing for Kids in English, Hindi & Gujarati | ABC Garden",
+            "name": "Alphabet Tracing for Kids in English, Hindi, Gujarati & Marathi | ABC Garden",
             "isPartOf": { "@id": "https://alphabet.shwez.in/#site" },
             "mainEntity": { "@id": "https://alphabet.shwez.in/#app" },
             "inLanguage": "en",
@@ -111,11 +112,12 @@
             "operatingSystem": "Any",
             "browserRequirements": "Requires JavaScript and a modern browser with canvas support.",
             "image": "https://alphabet.shwez.in/share.png",
-            "inLanguage": ["en", "hi", "gu"],
+            "inLanguage": ["en", "hi", "gu", "mr"],
             "teaches": [
               "English alphabet tracing",
               "Hindi letter formation",
-              "Gujarati letter formation"
+              "Gujarati letter formation",
+              "Marathi letter formation"
             ],
             "learningResourceType": "Interactive exercise",
             "isAccessibleForFree": true,
@@ -155,8 +157,9 @@
     <main id="picker">
       <nav aria-label="Alphabet">
         <button data-lang="en">English</button>
-        <button data-lang="hi" lang="hi">हिन्दी</button>
         <button data-lang="gu" lang="gu">ગુજરાતી</button>
+        <button data-lang="hi" lang="hi">हिन्दी</button>
+        <button data-lang="mr" lang="mr">मराठी</button>
       </nav>
       <div id="home"></div>
       <noscript
@@ -164,36 +167,186 @@
         Enable JavaScript and reload this page.</noscript
       >
       <footer class="garden-credit">
-        <details>
-          <summary>For parents</summary>
-          <section>
-            <h2>Alphabet tracing for kids</h2>
+        <button
+          id="parentsButton"
+          aria-haspopup="dialog"
+          aria-controls="parents"
+        >
+          For parents
+        </button>
+        <dialog id="parents" aria-labelledby="parentsTitle">
+          <form method="dialog">
+            <svg class="story" viewBox="0 0 120 100" aria-hidden="true">
+              <g fill="#fffaf1" stroke="#dda783" stroke-width="2">
+                <ellipse
+                  cx="38"
+                  cy="29"
+                  rx="11"
+                  ry="27"
+                  transform="rotate(-19 38 29)"
+                />
+                <ellipse
+                  cx="78"
+                  cy="29"
+                  rx="11"
+                  ry="27"
+                  transform="rotate(16 78 29)"
+                />
+                <ellipse
+                  cx="38"
+                  cy="30"
+                  rx="5"
+                  ry="19"
+                  fill="#ffabb0"
+                  transform="rotate(-19 38 29)"
+                  stroke="none"
+                />
+                <ellipse
+                  cx="78"
+                  cy="30"
+                  rx="5"
+                  ry="19"
+                  fill="#ffabb0"
+                  transform="rotate(16 78 29)"
+                  stroke="none"
+                />
+                <ellipse cx="58" cy="55" rx="37" ry="29" />
+              </g>
+              <g fill="#49314a">
+                <ellipse cx="44" cy="51" rx="3.4" ry="5" />
+                <ellipse cx="72" cy="51" rx="3.4" ry="5" />
+              </g>
+              <path fill="#ee8486" d="M53 55Q58 51 63 55Q58 63 53 55" />
+              <path
+                d="M53 60q5 6 10 0"
+                fill="none"
+                stroke="#65465a"
+                stroke-width="2"
+                stroke-linecap="round"
+              />
+              <g fill="#ffb3b3">
+                <ellipse cx="34" cy="58" rx="6" ry="3" />
+                <ellipse cx="82" cy="58" rx="6" ry="3" />
+              </g>
+              <path
+                fill="#fffbe3"
+                stroke="#749ae5"
+                stroke-width="2"
+                d="M58 74Q40 60 15 64L18 92H98L101 64Q76 60 58 74Z"
+              />
+              <path fill="#4d74df" d="M58 76L10 67 14 100H102L106 67Z" />
+              <path d="M58 76v24" stroke="#294caa" stroke-width="4" />
+              <path
+                fill="#ffe66b"
+                d="M81 77l3 6 7 1-5 5 1 7-6-3-6 3 1-7-5-5 7-1Z"
+              />
+              <g fill="#fff6e6" stroke="#dda783" stroke-width="2">
+                <ellipse cx="16" cy="84" rx="8" ry="10" />
+                <ellipse cx="100" cy="84" rx="8" ry="10" />
+              </g>
+            </svg>
+            <h2 id="parentsTitle">For parents</h2>
+            <button autofocus aria-label="Close parent guide">
+              <svg viewBox="0 0 24 24" aria-hidden="true">
+                <path
+                  d="M5 5L19 19M19 5L5 19"
+                  stroke="currentColor"
+                  stroke-width="3"
+                  stroke-linecap="round"
+                />
+              </svg>
+            </button>
+          </form>
+          <section tabindex="0" aria-label="Parent guide">
+            <h3>
+              <svg
+                aria-hidden="true"
+                viewBox="0 0 32 32"
+                stroke="#345473"
+                stroke-width="2"
+                stroke-linejoin="round"
+                stroke-linecap="round"
+              >
+                <path fill="#ffc754" d="M4 28l2-9L22 3q5-3 7 6L13 25Z" />
+                <path fill="#ff92a4" d="M19 6l7 7 3-4q-2-9-7-6Z" />
+                <path d="M6 19l7 6M5 25l2 2" /></svg
+              >Alphabet tracing for kids
+            </h3>
             <p>
-              ABC Garden is a free place to practise writing. Pick an English
-              capital or small letter, a Hindi letter such as
-              <span lang="hi">अ</span>, or a Gujarati letter such as
-              <span lang="gu">અ</span>.
+              Start with a letter your child knows. Choose English (Aa), Hindi
+              (<span lang="hi">अ</span>), Gujarati (<span lang="gu">અ</span>) or
+              Marathi (<span lang="mr">ळ</span>). All four alphabets are free to
+              practise.
             </p>
             <p>
-              Tap Demo to watch the strokes. Start at the green dot and follow
-              the arrows with a finger, stylus or mouse. Trace the letter to
-              earn a star. Tap Clear to try again.
+              Tap <strong>Demo</strong> and follow the green dot together. Then
+              let your child trace with a finger, stylus or mouse.
+              <strong>Clear</strong> gives them a fresh start.
             </p>
-            <h3>Sound and progress</h3>
+            <h3>
+              <svg
+                aria-hidden="true"
+                viewBox="0 0 32 32"
+                stroke="#345473"
+                stroke-width="2"
+                stroke-linejoin="round"
+                stroke-linecap="round"
+              >
+                <path
+                  fill="#ffda45"
+                  d="M16 2l5 9 10 1-7 8 1 10-9-5-9 5 1-10-7-8 10-1Z"
+                /></svg
+              >Sound and stars
+            </h3>
             <p>
-              Listen uses supported voices on your device. Gujarati may use a
-              Hindi approximation. Reset clears stars only for the selected
-              alphabet.
+              <strong>Listen</strong> uses supported voices on your device.
+              Marathi and Gujarati may use Hindi approximations if a matching
+              voice is unavailable.
             </p>
-            <h3>Suggest a feature</h3>
             <p>
-              What would help your child practise? Email
+              Each traced letter earns a star. <strong>Reset</strong> clears
+              stars only for the selected alphabet.
+            </p>
+            <h3>
+              <svg
+                aria-hidden="true"
+                viewBox="0 0 32 32"
+                stroke="#345473"
+                stroke-width="2"
+                stroke-linejoin="round"
+                stroke-linecap="round"
+              >
+                <rect
+                  x="2"
+                  y="6"
+                  width="28"
+                  height="21"
+                  rx="5"
+                  fill="#ffbaca"
+                />
+                <path fill="none" d="M4 9l12 10L28 9" /></svg
+              >Suggest a feature or report a bug
+            </h3>
+            <p>
+              Tell us what you’d like to see or what went wrong. Email
               <a
-                href="mailto:hello@shwezstudio.in?subject=ABC%20Garden%20feature%20request"
+                href="mailto:hello@shwezstudio.in?subject=ABC%20Garden%20feature%20request%20or%20bug%20report"
                 >hello@shwezstudio.in</a
               >. Please leave out children’s personal details.
             </p>
-            <h3>Privacy</h3>
+            <h3>
+              <svg
+                aria-hidden="true"
+                viewBox="0 0 32 32"
+                stroke="#345473"
+                stroke-width="2"
+                stroke-linejoin="round"
+                stroke-linecap="round"
+              >
+                <path fill="#85e1b8" d="M16 2l13 5Q30 23 16 30 2 23 3 7Z" />
+                <path fill="none" d="M10 16l4 4 8-9" /></svg
+              >Privacy
+            </h3>
             <p>
               Stars stay in this browser. Drawings are temporary. ABC Garden has
               no accounts, ads or analytics scripts. Your browser may use an
@@ -202,11 +355,11 @@
             </p>
             <p>
               The studio link opens another website with campaign tags that
-              identify this footer as the source.
+              identify ABC Garden as the source.
             </p>
             <small>© 2027 Shwez Studio LLP. All rights reserved.</small>
           </section>
-        </details>
+        </dialog>
         <a
           href="https://www.shwezstudio.in/?utm_source=alphabet.shwez.in&amp;utm_medium=referral&amp;utm_campaign=abc_garden&amp;utm_content=footer"
           target="_blank"

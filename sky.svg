@@ -1,6 +1,5 @@
-<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1200 400" preserveAspectRatio="none">
-<circle cx="140" cy="105" r="183" fill="url(#sunlight)"/>
-<g opacity=".9"><use href="#cloud" x="-40" y="132"/><use href="#cloud" transform="translate(970 50) scale(.65)"/><use href="#cloud" transform="translate(1090 280)"/><use href="#cloud" transform="translate(240 32) scale(.44)"/></g>
+<svg xmlns="http://www.w3.org/2000/svg" width="100%" height="100%">
+<!-- Side illustrations retain their aspect ratio and stay anchored to the outer edges. -->
 <defs>
   <linearGradient id="cloud-light" x2="0" y2="1">
     <stop offset=".55" stop-color="#fff"/><stop offset="1" stop-color="#ddf4ff"/>
@@ -38,11 +37,39 @@
     <path d="M-10 16Q0 27 10 16" fill="none" stroke="#633543" stroke-width="4" stroke-linecap="round"/>
   </g>
 </defs>
+<defs>
+  <g id="butterfly">
+    <path d="M0 2C-55-57-57 12-19 8C-48 20-15 44 0 11C13 44 48 20 19 8C57 12 55-57 0 2" fill="currentColor"/>
+    <path d="M0 0Q-2-14-13-15M0 0Q3-14 13-15" stroke="#684674" fill="none" stroke-width="2.5"/>
+    <rect x="-4" y="-4" width="8" height="22" rx="4" fill="#684674"/>
+    <g fill="#fff2ad"><circle cx="-25" cy="-6" r="6"/><circle cx="25" cy="-6" r="6"/><circle cx="-14" cy="17" r="4"/><circle cx="14" cy="17" r="4"/></g>
+  </g>
+</defs>
+<svg width="100%" height="100%" viewBox="0 0 460 400" preserveAspectRatio="xMinYMax meet">
+<circle cx="140" cy="105" r="183" fill="url(#sunlight)"/>
+<g opacity=".9"><use href="#cloud" x="-40" y="132"/><use href="#cloud" transform="translate(240 32) scale(.44)"/></g>
 <g transform="translate(140 105)">
   <circle r="81" fill="none" stroke="#ffe25b" stroke-width="22" stroke-dasharray="2 32" stroke-linecap="round"/>
   <circle r="65" fill="url(#sun)"/>
   <use href="#face" y="4"/>
 </g>
+<path d="M-8 325Q83 357 74 261T176 194" stroke="#fff" stroke-width="4" stroke-dasharray="4 12" fill="none" stroke-linecap="round"/>
+<use href="#butterfly" color="#fc779f" transform="translate(74 257) rotate(-26) scale(.93)"/>
+<g transform="translate(296 140) rotate(16) scale(.8)">
+  <path d="M0 58C-25 121 66 125 12 196" fill="none" stroke="#fff" stroke-width="4"/>
+  <path fill="#ff7183" d="M0-55 48-8 0 62-48-8Z"/>
+  <path fill="#ffde63" d="M0-55V-8H-48ZM0-8H48L0 62Z"/>
+  <path d="M-48-8H48M0-55V62" stroke="#fff" stroke-width="3"/>
+  <path d="M-14 76 15 89V71L-14 94ZM9 117 39 111 31 134 18 98Z" fill="#fb739a"/>
+</g>
+<use href="#branch" transform="scale(.85)"/>
+<g opacity=".68">
+  <use href="#swallow" transform="translate(231 102) rotate(-14) scale(.65)"/>
+  <use href="#swallow" transform="translate(259 79) scale(.46)"/>
+</g>
+</svg>
+<svg width="100%" height="100%" viewBox="740 0 460 400" preserveAspectRatio="xMaxYMax meet">
+<g opacity=".9"><use href="#cloud" transform="translate(970 50) scale(.65)"/><use href="#cloud" transform="translate(1090 280)"/></g>
 <g fill="none" stroke-width="15" opacity=".9">
   <path d="M825 200a140 140 0 0 1 280 0" stroke="#ff7798"/>
   <path d="M839 200a126 126 0 0 1 252 0" stroke="#ffad50"/>
@@ -52,30 +79,12 @@
 </g>
 <use href="#cloud" transform="translate(775 140) scale(.75)"/>
 <use href="#cloud" transform="translate(1010 117) scale(.95)"/>
-<defs>
-  <g id="butterfly">
-    <path d="M0 2C-55-57-57 12-19 8C-48 20-15 44 0 11C13 44 48 20 19 8C57 12 55-57 0 2" fill="currentColor"/>
-    <path d="M0 0Q-2-14-13-15M0 0Q3-14 13-15" stroke="#684674" fill="none" stroke-width="2.5"/>
-    <rect x="-4" y="-4" width="8" height="22" rx="4" fill="#684674"/>
-    <g fill="#fff2ad"><circle cx="-25" cy="-6" r="6"/><circle cx="25" cy="-6" r="6"/><circle cx="-14" cy="17" r="4"/><circle cx="14" cy="17" r="4"/></g>
-  </g>
-</defs>
-<path d="M-8 325Q83 357 74 261T176 194M1210 334Q1117 333 1138 239" stroke="#fff" stroke-width="4" stroke-dasharray="4 12" fill="none" stroke-linecap="round"/>
-<use href="#butterfly" color="#fc779f" transform="translate(74 257) rotate(-26) scale(.93)"/>
+<path d="M1210 334Q1117 333 1138 239" stroke="#fff" stroke-width="4" stroke-dasharray="4 12" fill="none" stroke-linecap="round"/>
 <use href="#butterfly" color="#9869f0" transform="translate(1138 239) rotate(26) scale(.85)"/>
-<g transform="translate(296 140) rotate(16) scale(.8)">
-  <path d="M0 58C-25 121 66 125 12 196" fill="none" stroke="#fff" stroke-width="4"/>
-  <path fill="#ff7183" d="M0-55 48-8 0 62-48-8Z"/>
-  <path fill="#ffde63" d="M0-55V-8H-48ZM0-8H48L0 62Z"/>
-  <path d="M-48-8H48M0-55V62" stroke="#fff" stroke-width="3"/>
-  <path d="M-14 76 15 89V71L-14 94ZM9 117 39 111 31 134 18 98Z" fill="#fb739a"/>
-</g>
-<use href="#branch" transform="scale(.85)"/>
 <use href="#branch" transform="translate(1200 0) scale(-.78 .78)"/>
 <g opacity=".68">
-  <use href="#swallow" transform="translate(231 102) rotate(-14) scale(.65)"/>
-  <use href="#swallow" transform="translate(259 79) scale(.46)"/>
   <use href="#swallow" transform="translate(774 81) rotate(9) scale(.72)"/>
   <use href="#swallow" transform="translate(804 59) scale(.46)"/>
 </g>
+</svg>
 </svg>

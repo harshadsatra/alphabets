@@ -19,9 +19,13 @@ body {
   min-height: 100dvh;
   padding: max(14px, env(safe-area-inset-top)) 4vw
     max(24px, env(safe-area-inset-bottom));
+  /* Keep the same illustration scale on both screens as the window widens. */
+  /* Only constrain narrow screens where opposite edges would overlap. */
+  --scene-height: min(43svh, 340px, 50vw - 40px);
   background:
-    url(sky.svg) center top/100% min(50dvh, 36vw) no-repeat,
-    url(garden.svg) center bottom/100% min(62.5dvh, 46vw) no-repeat,
+    url(sky.svg) center top/100% var(--scene-height) no-repeat,
+    url(garden.svg) center bottom/100% calc(var(--scene-height) * 1.25)
+      no-repeat,
     linear-gradient(#7bd6ff, #dcf9ff 80%);
   color: #254c75;
   font:
@@ -275,7 +279,9 @@ output {
     font-size: 7.6vw;
   }
   nav button {
-    width: 27vw;
+    width: 21.5vw;
+    font-size: clamp(14px, 4vw, 17px);
+    padding: 0 2px;
   }
 }
 @media (prefers-reduced-motion: reduce) {
@@ -440,7 +446,7 @@ canvas {
   padding: 0 12px;
 }
 .garden-credit > a,
-summary {
+#parentsButton {
   display: flex;
   align-items: center;
   justify-content: center;
@@ -449,14 +455,52 @@ summary {
   cursor: pointer;
   padding: 0 10px;
 }
-summary::-webkit-details-marker {
-  display: none;
+#parentsButton {
+  background: transparent;
+  box-shadow: none;
 }
-summary::after {
+#parentsButton::after {
   content: "+";
 }
-details[open] summary::after {
-  content: "−";
+html:has(#parents[open]) {
+  overflow: hidden;
+  overscroll-behavior: none;
+}
+#parents {
+  width: min(92vw, 580px);
+  max-height: 86vh;
+  max-height: min(86dvh, 760px);
+  padding: 0;
+  border: 0;
+  border-radius: 26px;
+  overflow: hidden;
+  color: #254c75;
+  box-shadow: 0 18px 65px #18345240;
+}
+#parents[open] {
+  display: flex;
+  flex-direction: column;
+}
+#parents::backdrop {
+  background: #15395188;
+}
+#parents form {
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  padding: 10px 14px 10px 24px;
+  background: #e6f6ff;
+}
+#parents h2 {
+  margin: 0;
+  font-size: 26px;
+}
+#parents form button {
+  display: grid;
+  place-items: center;
+  min-height: 44px;
+  min-width: 44px;
+  box-shadow: 0 3px #c2dff1;
 }
 .garden-credit > a {
   color: inherit;
@@ -471,19 +515,22 @@ details[open] summary::after {
   font-weight: 700;
 }
 .garden-credit a:hover strong,
-summary:hover {
+#parentsButton:hover {
   text-decoration: underline;
 }
 .garden-credit section {
   font:
     16px/1.5 system-ui,
     sans-serif;
-  padding: 0 15px 10px;
+  padding: 12px 24px 24px;
+  overflow-y: auto;
+  overscroll-behavior: contain;
+  scrollbar-color: #709dbe #ecf6fc;
   user-select: text;
   -webkit-user-select: text;
 }
-.garden-credit h2,
 .garden-credit h3 {
+  font-size: 20px;
   font-family: Fredoka, sans-serif;
   margin: 8px 0;
 }
@@ -496,7 +543,7 @@ summary:hover {
     padding: 0 5px;
   }
   .garden-credit > a,
-  summary {
+  #parentsButton {
     padding: 0 4px;
     gap: 3px;
   }
@@ -506,10 +553,6 @@ summary:hover {
   display: none;
 }
 body:has(#lesson:not([hidden])) {
-  background-size:
-    100% min(58dvh, 39vw),
-    100% min(80dvh, 61vw),
-    auto;
   padding-block: max(10px, env(safe-area-inset-top))
     max(14px, env(safe-area-inset-bottom));
 }
@@ -579,4 +622,70 @@ body:has(#lesson:not([hidden])) #score {
   background: white;
   border-radius: 28px;
   padding: 12px 24px;
+}
+#parents form {
+  flex: none;
+  position: relative;
+  padding: 12px 14px 14px clamp(92px, 24vw, 134px);
+  min-height: 94px;
+  background:
+    radial-gradient(ellipse 85% 26px at 20% 108%, #85d477 98%, transparent),
+    radial-gradient(ellipse 65% 29px at 100% 112%, #b7e782 98%, transparent),
+    linear-gradient(#97e0ff, #e8faff);
+}
+#parents .story {
+  position: absolute;
+  bottom: 0;
+  left: 2%;
+  width: clamp(76px, 22vw, 108px);
+  height: auto;
+}
+#parents h2 {
+  font:
+    700 clamp(22px, 6.6vw, 35px)/1 Fredoka,
+    sans-serif;
+  color: #215575;
+  text-shadow: 0 2px white;
+}
+#parents h3 {
+  display: flex;
+  align-items: center;
+  gap: 10px;
+  line-height: 1.2;
+}
+#parents h3:not(:first-child) {
+  margin-top: 21px;
+  padding-top: 17px;
+  border-top: 2px dashed #d6e9ee;
+}
+#parents h3 svg {
+  width: 29px;
+  height: 29px;
+  flex: none;
+}
+#parents strong {
+  font-weight: 700;
+  color: #3454ab;
+}
+#parents section {
+  background: #fffefa;
+  padding-inline: clamp(16px, 5vw, 30px);
+}
+#parents section small {
+  display: block;
+  margin-top: 22px;
+  color: #52727f;
+}
+#parents section:focus-visible {
+  outline: 3px solid #4f73d2;
+  outline-offset: -4px;
+}
+@media (max-height: 490px) {
+  #parents form {
+    min-height: 62px;
+    padding-block: 6px;
+  }
+  #parents .story {
+    width: 70px;
+  }
 }

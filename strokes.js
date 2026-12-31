@@ -157,6 +157,20 @@ function indicPaths() {
     right(ksha),
     right(gya),
   ];
-  return { hi, gu };
+  const marathiForms = {
+    ळ: headline(
+      "M65 30V54|M65 54C39 54 47 93 23 93C-4 93 1 40 28 56C43 64 43 93 65 93C91 93 89 54 65 54",
+    ),
+    ॲ: headline(a + "|M57 5Q74 32 91 5", 54, 94),
+    ऑ: headline(aa + "|M69 5Q87 32 105 5", 55, 114),
+    ऌ: headline(
+      "M64 30V49|M38 92C-6 65 20 33 47 58|M41 65C61 26 101 57 65 82S64 122 81 107",
+    ),
+  };
+  // Match by glyph so the extra Marathi vowels never shift consonant paths.
+  const mr = SETS.mr.map(
+    (symbol) => marathiForms[symbol] ?? hi[SETS.hi.indexOf(symbol)],
+  );
+  return { hi, gu, mr };
 }
 const INDIC = indicPaths();
